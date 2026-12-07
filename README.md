@@ -1,10 +1,15 @@
 ●Student Name: Anushka Umesh Desai
+
 ●Roll Number / PRN: 135
+
 ●Course: Programming Through Problem Solving (PPS)
+
 ●Branch: Computer Science and Engineering
+
 ●Academic Year: 2026–2027
 
 ●About This Repository
+
 This repository contains my PPS self-learning assignments. It includes C programming, AI-assisted debugging, file handling and GitHub version control.
 
 ●Assignment List
